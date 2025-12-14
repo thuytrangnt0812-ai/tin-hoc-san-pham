@@ -1,0 +1,114 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Inter, sans-serif;
+  color: #2f2f2f;
+  background:
+    linear-gradient(rgba(255,255,255,.85), rgba(255,255,255,.9)),
+    url("https://images.unsplash.com/photo-1520975922284-9d2ec9b09f93") center/cover fixed no-repeat;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.header{
+  height: 65vh;
+  background:
+    linear-gradient(rgba(255,255,255,.6), rgba(255,255,255,.85)),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.header h1{
+  font-family: "Playfair Display", serif;
+  font-size: 64px;
+  letter-spacing: 6px;
+}
+
+.header p{
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+/* CONTAINER */
+.container{
+  max-width: 1200px;
+  margin: -120px auto 80px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.card{
+  background: rgba(255,255,255,0.8);
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.15);
+  backdrop-filter: blur(8px);
+  transform: translateY(60px);
+  opacity: 0;
+  transition: all .8s ease;
+}
+
+.card.show{
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.card h2{
+  font-family: "Playfair Display", serif;
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+.card p{
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* COVER */
+.cover img{
+  width: 100%;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+.info p{
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* QUOTE */
+.quote-card blockquote{
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-style: italic;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.quote-card span{
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  opacity: .7;
+}
+
+/* FOOTER */
+footer{
+  text-align: center;
+  padding-bottom: 30px;
+  opacity: .6;
+  font-size: 14px;
+}
+
+
